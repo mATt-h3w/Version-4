@@ -28,7 +28,10 @@ jobs:
         working-directory: ${{ env.ROOT }}
         run: gradle assembleDebug --stacktrace
 
+      - name: Rename APK
+        run: cp ${{ env.ROOT }}/app/build/outputs/apk/debug/app-debug.apk FPSMonitor.apk
+
       - uses: actions/upload-artifact@v4
         with:
           name: FPSMonitor-v6.1-apk
-          path: ${{ env.ROOT }}/app/build/outputs/apk/debug/*.apk
+          path: FPSMonitor.apk
