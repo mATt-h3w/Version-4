@@ -1,4 +1,4 @@
-name: Build APK
+name: FPSMonitor APK
 
 on: [push, workflow_dispatch]
 
